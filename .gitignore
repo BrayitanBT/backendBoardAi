@@ -1,0 +1,9 @@
+# dependencias
+node_modules/
+
+# variables de entorno (NO SE SUBEN)
+.env
+.env.*
+
+# logs
+npm-debug.log*
